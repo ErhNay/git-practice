@@ -1,1 +1,3 @@
-# Git practice
+#Git Practice
+##Add add() function
+##Add subtract() function
