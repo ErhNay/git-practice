@@ -1,4 +1,9 @@
 # Git Practice
 
 ## Add add() function
+
+- `add(a, b)`: returns the sum of `a` and `b`.
+
 ## Add subtract() function
+
+- `subtract(a, b)`: returns `a` minus `b`.
