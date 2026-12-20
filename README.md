@@ -8,3 +8,7 @@
 
 - `subtract(a, b)`: returns `a` minus `b`.
 
+## Add multiply () function
+ 
+- `multiply(a, b)`: returns `a` times `b`.
+
