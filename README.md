@@ -20,3 +20,7 @@
 ## Add power() function
 
 - `power(a, b)`: returns `a` raised to the power of `b`.
+
+## Add mod(a,b) function
+
+- `modulo(a, b)`: returns the remainder when `a` is divided by `b`. `b` must not be zero.
