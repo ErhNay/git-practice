@@ -16,4 +16,7 @@
 ## Add divide() function
 
 - `divide(a, b)`: returns `a` divided by `b`. `b` must not be zero.
+
 ## Add power() function
+
+- `power(a, b)`: returns `a` raised to the power of `b`.
