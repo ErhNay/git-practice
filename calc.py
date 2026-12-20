@@ -17,5 +17,5 @@ def mod(a,b):
     return (a%b)
 
  
-def sqrt(a,b):
-   return (a ** 0.5)
+def sqrt(a):
+    return (a ** 0.5)

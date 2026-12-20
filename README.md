@@ -23,4 +23,9 @@
 
 ## Add mod(a,b) function
 
-- `modulo(a, b)`: returns the remainder when `a` is divided by `b`. `b` must not be zero.
+- `mod(a, b)`: returns the remainder when `a` is divided by `b`. `b` must not be zero.
+
+## Add sqrt() function
+
+- `sqrt(a)`: returns the square root of `a`.
+
