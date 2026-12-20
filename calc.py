@@ -15,3 +15,7 @@ def power(a,b):
 
 def mod(a,b):
     return (a%b)
+
+ 
+def sqrt(a,b):
+   return (a ** 0.5)
