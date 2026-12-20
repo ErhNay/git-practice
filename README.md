@@ -12,3 +12,6 @@
  
 - `multiply(a, b)`: returns `a` times `b`.
 
+
+## Add divide() function
+- `divide(a, b)`: returns `a` divided by `b`. `b` must not be zero.
