@@ -2,7 +2,7 @@ def add(a,b):
     return a + b
  
 def subtract(a,b):
-    return abs(a-b)
+    return a - b
  
 def multiply(a,b):
     return (a * b)
@@ -17,5 +17,5 @@ def mod(a,b):
     return (a%b)
 
  
-def sqrt(a,b):
-   return (a ** 0.5)
+def sqrt(a):
+    return (a ** 0.5)
